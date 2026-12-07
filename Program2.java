@@ -5,12 +5,12 @@ class Program2 {
         Scanner sc = new Scanner(System.in);
         
         System.out.print("Enter first number: ");
-        int a = sc.nextInt();
+        int x = sc.nextInt();
         
         System.out.print("Enter second number: ");
-        int b = sc.nextInt();
+        int y = sc.nextInt();
         
-        int sum = a + b;
+        int sum = x + y;
         System.out.println("Sum = " + sum);
     }
 }
