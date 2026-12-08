@@ -11,6 +11,5 @@ public class program3{
         } else {
             System.out.println(num + " is Odd");
         }
-        sc.close();
     }
 }
